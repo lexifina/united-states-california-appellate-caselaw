@@ -1,6 +1,6 @@
 # US case law: The intermediate appellate courts of California
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of California, United States, which global-law reads at `united-states/california-appellate/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of California, United States, which global-law reads at `united-states/california/appellate/caselaw/`.
 
 Every published opinion of the intermediate appellate courts of California in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 101,019 decisions from 1837-06-25 to the end of the source (Cal. App. 2d, Cal. App. 3d, Cal. App. 4th, Cal. App., Cal. Rptr. 3d, Cal. App. 5th, Cal. 4th, Cal. 3d).
